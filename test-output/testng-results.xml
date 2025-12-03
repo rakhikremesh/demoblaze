@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="20" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-03T20:32:05 IST" name="Default suite" finished-at="2025-12-03T20:32:48 IST" duration-ms="42813">
+    <groups>
+    </groups>
+    <test started-at="2025-12-03T20:32:05 IST" name="Default test" finished-at="2025-12-03T20:32:48 IST" duration-ms="42813">
+      <class name="test.demotest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:05 IST" name="setup" finished-at="2025-12-03T20:32:12 IST" duration-ms="6663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:12 IST" name="methd" finished-at="2025-12-03T20:32:12 IST" duration-ms="82" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.titletest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="titletest()[pri:1, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:12 IST" name="titletest" finished-at="2025-12-03T20:32:12 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titletest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:12 IST" name="aftermthd" finished-at="2025-12-03T20:32:12 IST" duration-ms="16" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titletest status=SUCCESS method=demotest.titletest()[pri:1, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:12 IST" name="methd" finished-at="2025-12-03T20:32:12 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.logintest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="logintest()[pri:2, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:12 IST" name="logintest" finished-at="2025-12-03T20:32:15 IST" duration-ms="2411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:15 IST" name="aftermthd" finished-at="2025-12-03T20:32:15 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logintest status=SUCCESS method=demotest.logintest()[pri:2, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:15 IST" name="methd" finished-at="2025-12-03T20:32:15 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.loginvaliadtiontest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="loginvaliadtiontest()[pri:3, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:15 IST" name="loginvaliadtiontest" finished-at="2025-12-03T20:32:17 IST" duration-ms="2137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginvaliadtiontest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="aftermthd" finished-at="2025-12-03T20:32:17 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginvaliadtiontest status=SUCCESS method=demotest.loginvaliadtiontest()[pri:3, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="methd" finished-at="2025-12-03T20:32:17 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.contentVerificationTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="contentVerificationTest()[pri:4, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="contentVerificationTest" finished-at="2025-12-03T20:32:17 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contentVerificationTest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="aftermthd" finished-at="2025-12-03T20:32:17 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=contentVerificationTest status=SUCCESS method=demotest.contentVerificationTest()[pri:4, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="methd" finished-at="2025-12-03T20:32:17 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.linkCountTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="linkCountTest()[pri:5, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="linkCountTest" finished-at="2025-12-03T20:32:17 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkCountTest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="aftermthd" finished-at="2025-12-03T20:32:17 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=linkCountTest status=SUCCESS method=demotest.linkCountTest()[pri:5, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="methd" finished-at="2025-12-03T20:32:17 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.laptopclicktest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="laptopclicktest()[pri:6, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:17 IST" name="laptopclicktest" finished-at="2025-12-03T20:32:19 IST" duration-ms="2285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- laptopclicktest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:19 IST" name="aftermthd" finished-at="2025-12-03T20:32:19 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=laptopclicktest status=SUCCESS method=demotest.laptopclicktest()[pri:6, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:19 IST" name="methd" finished-at="2025-12-03T20:32:19 IST" duration-ms="24" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.applemonitorclicktest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="applemonitorclicktest()[pri:7, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:19 IST" name="applemonitorclicktest" finished-at="2025-12-03T20:32:25 IST" duration-ms="5755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applemonitorclicktest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:25 IST" name="aftermthd" finished-at="2025-12-03T20:32:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=applemonitorclicktest status=SUCCESS method=demotest.applemonitorclicktest()[pri:7, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:25 IST" name="methd" finished-at="2025-12-03T20:32:25 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.addtocartclicktest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="addtocartclicktest()[pri:8, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:25 IST" name="addtocartclicktest" finished-at="2025-12-03T20:32:27 IST" duration-ms="2068" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[5]/div/div[2]/div[2]/div/a"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bfc5b9ae1318583efc4ffb09cf6e037b, findElement {using=xpath, value=/html/body/div[5]/div/div[2]/div[2]/div/a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\anees\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52873}, goog:processID: 1968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52873/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bfc5b9ae1318583efc4ffb09cf6e037b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[5]/div/div[2]/div[2]/div/a"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bfc5b9ae1318583efc4ffb09cf6e037b, findElement {using=xpath, value=/html/body/div[5]/div/div[2]/div[2]/div/a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\anees\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52873}, goog:processID: 1968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52873/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bfc5b9ae1318583efc4ffb09cf6e037b
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+at page.demopage.addtocartclick(demopage.java:133)
+at test.demotest.addtocartclicktest(demotest.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addtocartclicktest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:27 IST" name="aftermthd" finished-at="2025-12-03T20:32:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addtocartclicktest status=FAILURE method=demotest.addtocartclicktest()[pri:8, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:27 IST" name="methd" finished-at="2025-12-03T20:32:27 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.cartmenuclicktest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="cartmenuclicktest()[pri:9, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:27 IST" name="cartmenuclicktest" finished-at="2025-12-03T20:32:31 IST" duration-ms="3812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartmenuclicktest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:31 IST" name="aftermthd" finished-at="2025-12-03T20:32:31 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartmenuclicktest status=SUCCESS method=demotest.cartmenuclicktest()[pri:9, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:31 IST" name="methd" finished-at="2025-12-03T20:32:31 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.placeordertest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="placeordertest()[pri:10, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:31 IST" name="placeordertest" finished-at="2025-12-03T20:32:33 IST" duration-ms="2210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeordertest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:33 IST" name="aftermthd" finished-at="2025-12-03T20:32:33 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=placeordertest status=SUCCESS method=demotest.placeordertest()[pri:10, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:33 IST" name="methd" finished-at="2025-12-03T20:32:33 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.nametest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="nametest()[pri:11, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:33 IST" name="nametest" finished-at="2025-12-03T20:32:36 IST" duration-ms="2292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nametest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=nametest status=SUCCESS method=demotest.nametest()[pri:11, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.countrytest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="countrytest()[pri:12, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="countrytest" finished-at="2025-12-03T20:32:36 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countrytest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=countrytest status=SUCCESS method=demotest.countrytest()[pri:12, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method signature="citytest()[pri:13, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="citytest" finished-at="2025-12-03T20:32:36 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- citytest -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.citytest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=citytest status=SUCCESS method=demotest.citytest()[pri:13, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.cardtest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="cardtest()[pri:14, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="cardtest" finished-at="2025-12-03T20:32:36 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cardtest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cardtest status=SUCCESS method=demotest.cardtest()[pri:14, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.monthtest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="monthtest()[pri:15, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="monthtest" finished-at="2025-12-03T20:32:36 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- monthtest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=monthtest status=SUCCESS method=demotest.monthtest()[pri:15, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.yeartest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="yeartest()[pri:16, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="yeartest" finished-at="2025-12-03T20:32:36 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- yeartest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=yeartest status=SUCCESS method=demotest.yeartest()[pri:16, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method signature="purchasebtntest()[pri:17, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="purchasebtntest" finished-at="2025-12-03T20:32:36 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- purchasebtntest -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.purchasebtntest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="aftermthd" finished-at="2025-12-03T20:32:36 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=purchasebtntest status=SUCCESS method=demotest.purchasebtntest()[pri:17, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="methd" finished-at="2025-12-03T20:32:36 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.screenshottest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="screenshottest()[pri:18, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:36 IST" name="screenshottest" finished-at="2025-12-03T20:32:39 IST" duration-ms="2300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- screenshottest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:39 IST" name="aftermthd" finished-at="2025-12-03T20:32:39 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=screenshottest status=SUCCESS method=demotest.screenshottest()[pri:18, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method signature="okbtntest()[pri:19, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:39 IST" name="okbtntest" finished-at="2025-12-03T20:32:42 IST" duration-ms="3675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- okbtntest -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:39 IST" name="methd" finished-at="2025-12-03T20:32:39 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.okbtntest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:42 IST" name="aftermthd" finished-at="2025-12-03T20:32:42 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=okbtntest status=SUCCESS method=demotest.okbtntest()[pri:19, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method signature="aboutustest()[pri:20, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:42 IST" name="aboutustest" finished-at="2025-12-03T20:32:45 IST" duration-ms="2422" status="FAIL">
+          <exception class="org.openqa.selenium.ElementNotInteractableException">
+            <message>
+              <![CDATA[element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bfc5b9ae1318583efc4ffb09cf6e037b, clickElement {id=f.23203679CE793D5731CFD40BDDB4796E.d.EF1B37226627B508A6E952D612B7B431.e.370}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\anees\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52873}, goog:processID: 1968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52873/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (bfc5b9ae1318583efc4ffb09cf6e037b)] -> xpath: /html/body/div[4]/div/div/div[2]/form/div/div/button]
+Session ID: bfc5b9ae1318583efc4ffb09cf6e037b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bfc5b9ae1318583efc4ffb09cf6e037b, clickElement {id=f.23203679CE793D5731CFD40BDDB4796E.d.EF1B37226627B508A6E952D612B7B431.e.370}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\anees\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52873}, goog:processID: 1968, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52873/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (bfc5b9ae1318583efc4ffb09cf6e037b)] -> xpath: /html/body/div[4]/div/div/div[2]/form/div/div/button]
+Session ID: bfc5b9ae1318583efc4ffb09cf6e037b
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+at page.demopage.aboutuslick(demopage.java:183)
+at test.demotest.aboutustest(demotest.java:147)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementNotInteractableException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutustest -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:42 IST" name="methd" finished-at="2025-12-03T20:32:42 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.aboutustest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:45 IST" name="aftermthd" finished-at="2025-12-03T20:32:45 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=aboutustest status=FAILURE method=demotest.aboutustest()[pri:20, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:45 IST" name="methd" finished-at="2025-12-03T20:32:45 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.closebtntest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="closebtntest()[pri:21, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:45 IST" name="closebtntest" finished-at="2025-12-03T20:32:47 IST" duration-ms="2250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebtntest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:47 IST" name="aftermthd" finished-at="2025-12-03T20:32:47 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=closebtntest status=SUCCESS method=demotest.closebtntest()[pri:21, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:47 IST" name="methd" finished-at="2025-12-03T20:32:47 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.demotest.logouttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="logouttest()[pri:21, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:47 IST" name="logouttest" finished-at="2025-12-03T20:32:48 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logouttest -->
+        <test-method is-config="true" signature="aftermthd(org.testng.ITestResult)[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:48 IST" name="aftermthd" finished-at="2025-12-03T20:32:48 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logouttest status=SUCCESS method=demotest.logouttest()[pri:21, instance:test.demotest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermthd -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.demotest@5bda8e08]" started-at="2025-12-03T20:32:48 IST" name="teardown" finished-at="2025-12-03T20:32:48 IST" duration-ms="671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.demotest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
